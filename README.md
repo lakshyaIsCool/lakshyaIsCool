@@ -6,6 +6,8 @@
 
 <p align="center">
   <a href="https://github.com/lakshyaIsCool/disasterops"><img src="https://img.shields.io/badge/Featured-DisasterOps-2EA043?style=for-the-badge" alt="Featured project: DisasterOps"></a>
+  <a href="https://www.linkedin.com/in/lakshya-pratap-singh-185780331/"><img src="https://img.shields.io/badge/LinkedIn-Lakshya%20Pratap%20Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:lakshyachandel08012005@gmail.com"><img src="https://img.shields.io/badge/Email-lakshyachandel08012005%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/lakshyaIsCool/disasterops/actions"><img src="https://img.shields.io/github/actions/workflow/status/lakshyaIsCool/disasterops/ci.yml?branch=main&style=for-the-badge&label=DisasterOps%20tests" alt="DisasterOps test status"></a>
   <a href="https://github.com/lakshyaIsCool?tab=repositories"><img src="https://img.shields.io/badge/GitHub-All%20projects-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="All projects"></a>
 </p>
@@ -15,6 +17,7 @@
 - I build **machine learning projects**: flood decision support, captions for satellite images, a movie recommender and a spam filter
 - I turn models into **apps people can use**, with Streamlit, Gradio, FastAPI and React
 - My largest project, **DisasterOps**, comes with automated tests, measured results and a list of its limits
+- Reach me at **lakshyachandel08012005@gmail.com**
 
 ## Satellite images and disaster response
 
@@ -131,6 +134,7 @@ block a single normal message in the test.
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
 <p align="center">
-  <a href="https://github.com/lakshyaIsCool/disasterops">DisasterOps</a> ·
+  <a href="https://www.linkedin.com/in/lakshya-pratap-singh-185780331/">LinkedIn</a> ·
+  <a href="mailto:lakshyachandel08012005@gmail.com">Email</a> ·
   <a href="https://github.com/lakshyaIsCool?tab=repositories">All projects</a>
 </p>
